@@ -8,6 +8,10 @@ A fictional art fair has 32 booths. A visitor knows the name **Clay Atelier**, b
 | Two exhibitors swap | [Open the revised map](https://macouinea-web.github.io/exhibitor-map-example/Saturday.html) | [Saturday.csv](Saturday.csv) | Clay Atelier at C07 and Mode Linen at B06 |
 | One exhibitor has two booths | [Open the two-booth example](https://macouinea-web.github.io/exhibitor-map-example/TwoBooths.html) | [TwoBooths.csv](TwoBooths.csv) | Two results for Clay Atelier. Select C07 or D04 separately. |
 
+## Rehearse a booth change
+
+[Run the free expo desk drill](https://macouinea-web.github.io/exhibitor-map-example/expo-desk.html) with a volunteer before doors open. Compare the two maps, practice updating a map without changing its link, and [print a blank handoff sheet](https://macouinea-web.github.io/exhibitor-map-example/booth-handoff.pdf). A new tab can still show a cached map. Reload the exact address on your sign and check both moved booths and one unchanged booth before directing visitors.
+
 ## Check a floor plan
 
 [Booth Match Check](https://github.com/macouinea-web/exhibitor-map-example/releases/tag/check-v1.0.1) is the free desktop checker. Download the HTML file under Assets and open it in current desktop Chrome or Edge. It reads local files. The editor that exports these maps is sold separately.
