@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A free expo desk drill for conference volunteers. Check a last-minute booth change against two searchable maps, rehearse a link update, and print a reusable handoff sheet.">
+<title>When two exhibitors swap booths | Expo desk field guide</title>
+<style>
+*{box-sizing:border-box} :root{--ink:#112f2c;--teal:#075748;--paper:#f8f8f1;--pale:#d0eedd;--line:#c9d3c9;--warm:#ffd294}
+body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main,header,footer{max-width:1112px;width:91%;margin:auto}h1,h2,h3,p,figure,ul{margin:0}
+a{color:var(--teal);text-underline-offset:.19em;text-decoration-thickness:.07em;font-weight:640}
+a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #ba431a;outline-offset:4px}
+header,footer,.legend,figcaption,.step .bar,.pair{display:flex;justify-content:space-between;align-items:center;gap:14px}
+header{padding:20px 0;border-bottom:1px solid var(--line);font-size:15px}
+.brand{display:flex;align-items:center;gap:10px;font-size:18px;letter-spacing:-.04em;font-weight:780}
+.icon{display:grid;grid-template-columns:repeat(2,10px);gap:3px}
+.icon i{height:10px;border-radius:2px;background:var(--teal)}.icon i:last-child{border-radius:50%;background:#e45b33}
+.eyebrow, .number, .grid .aisle{font:725 12px/1.35 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.eyebrow{color:var(--teal)}.hero{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center;padding:clamp(36px,5vw,66px) 0}
+h1,h2{font:500 clamp(38px,4.65vw,64px)/1.02 Georgia,serif;letter-spacing:-.045em;text-wrap:balance}
+h1{margin:15px 0 20px}h2{font-size:clamp(29px,3vw,41px);margin:0 0 16px}h3{font-size:18px;line-height:1.34;letter-spacing:-.015em}
+.hero p{max-width:46ch}.hero p+ p{margin-top:14px}.mini{font-size:14px;color:#405d54}
+figure{background:#123b36;color:var(--paper);padding:clamp(14px,2.3vw,30px);border-radius:20px}
+figcaption{font-size:14px}figcaption span{font-size:13px;color:#cae8de}
+.grid{display:grid;grid-template-columns:repeat(4,1fr) .46fr repeat(4,1fr);gap:5px;margin:24px 0;align-items:center}
+.grid span:not(:empty){display:grid;place-items:center;height:35px;background:#26514c;color:#d6e8e1;border-radius:4px;font:560 13px/1 ui-monospace,monospace}
+.grid span.aisle{grid-column:1/-1;font:650 10px/1.3 system-ui,sans-serif;letter-spacing:.18em;background:none;color:#bcd7d0;height:24px}
+.grid span.clay,.grid span.linen{color:#143732;font-weight:bold;background:var(--warm)}.grid span.linen{background:var(--pale)}
+.grid span.same{background:transparent;outline:1.5px dashed #e1f0e9;outline-offset:-2px;color:#fff}
+.legend{gap:8px;flex-wrap:wrap;font-size:14px}.legend b{margin-right:4px}.claytext{color:var(--warm)}.linentext{color:var(--pale)}
+.step{display:grid;grid-template-columns:minmax(134px,21%) minmax(0,1fr);gap:4%;border-top:1px solid var(--line);padding:36px 0}
+.number{padding-top:9px;color:#32675b;display:flex;align-items:baseline;gap:14px}
+.number strong{display:inline-grid;place-items:center;min-width:30px;height:30px;font-size:14px;letter-spacing:0;border-radius:50%;background:#dcebe0}
+.step p{max-width:72ch}.step p+p,.answer p,.pair+p{margin-top:14px}.pair{align-items:stretch;margin:20px 0;gap:12px}
+.map{display:block;background:#e4ede6;color:var(--ink);padding:19px 22px;border-radius:12px;text-decoration:none;flex:1;line-height:1.35}
+.map:hover{background:#cde4d9}.map span{display:block;color:#416758;font-weight:500;font-size:14px;margin-bottom:4px}.map b{float:right}
+details{border:1px solid #aebeb1;border-radius:12px;padding:0 18px;background:#fffefa}summary{min-height:54px;cursor:pointer;font-weight:650;padding:13px 0;color:var(--teal);line-height:1.45}details[open]{padding-bottom:17px}
+.answer{border-top:1px solid var(--line);padding:0 0 5px}table{border-collapse:collapse;width:100%;font-size:16px;text-align:left;font-variant-numeric:tabular-nums}th,td{padding:9px 6px;border-bottom:1px solid #dce4da}
+li+li{margin-top:10px}ol{padding-left:1.5em;margin:18px 0}ol li::marker{color:var(--teal);font-weight:700}
+.roster{columns:2;column-gap:26px;list-style:none;padding:0;font-size:15px}
+.roster li{display:flex;justify-content:space-between;gap:12px;break-inside:avoid;padding:6px 0;margin:0;border-top:1px solid #dfe5db}
+.panel{margin:24px 0 0;padding:20px 22px;border-left:4px solid var(--teal);background:#e4ede6;border-radius:0 10px 10px 0}
+.panel h3{margin-bottom:5px}.checks{list-style:none;padding:0;margin-top:14px}
+label{display:flex;align-items:flex-start;gap:13px;cursor:pointer}
+input{flex:none;width:21px;height:21px;accent-color:var(--teal);margin:3px 0 0}
+footer{border-top:1px solid var(--line);padding:24px 0 50px;align-items:flex-start;font-size:14px;gap:30px}
+footer p{max-width:680px}
+@media(max-width:900px){.hero{gap:4%}.legend{font-size:13px}.grid{gap:3px}.grid span:not(:empty):not(.aisle){font-size:11px}.step{grid-template-columns:150px minmax(0,1fr)}}
+@media(max-width:760px){body{font-size:16px}header{padding:14px 0;font-size:13px}.brand{font-size:16px}.hero,.step{display:block}.hero{padding:28px 0}.hero h1{font-size:clamp(37px,8vw,50px)}figure{margin-top:22px;padding:20px}.step{padding:26px 0}.number{padding:0 0 14px}.grid span:not(:empty):not(.aisle){height:31px;font-size:12px}.grid{margin:15px 0}.step h2{margin-bottom:12px}.map{padding:14px}.pair{margin:15px 0}footer{display:block}footer p{margin-top:10px}}
+@media(max-width:520px){.pair{display:grid;grid-template-columns:1fr;gap:8px}.roster{columns:1}details{padding:0 12px}.panel{padding:16px}.grid span:not(:empty):not(.aisle){font-size:11px;height:27px}table{font-size:14px}th,td{padding:8px 3px}figure{padding:14px}.legend{font-size:12px}figcaption,figcaption span{font-size:12px}.icon{gap:2px;grid-template-columns:repeat(2,8px)}.icon i{height:8px}.brand{gap:7px}header{gap:6px}.grid{gap:2px}}
+@media(max-width:350px){header{flex-wrap:wrap}.legend{font-size:11px}.grid span:not(:empty):not(.aisle){font-size:10px}}
+@media print{body{background:white;font-size:11pt}.pair,.panel,figure,details,li{break-inside:avoid}header,main,footer{width:100%}.hero,.step{display:block;padding:12px 0}.hero figure{display:none}.map,summary{padding:6px}h1,h2{font-size:21pt}.number{margin-bottom:12px}}
+</style>
+</head><body>
+<header><div class="brand"><span class="icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Booth Match</div><a href="#handoff">Handoff sheet ↓</a></header>
+<main>
+<section class="hero">
+<div><div class="eyebrow">Expo desk &nbsp; / &nbsp; Volunteer drill</div>
+<h1>Two exhibitors swapped booths. Which map is live?</h1>
+<p>Clay Atelier has moved to <strong>C07</strong>. A visitor’s phone still says <strong>B06</strong>. Work with a teammate to spot the old map and get the desk, the signs and the website back in sync.</p>
+<p class="mini">Fictional fair · 32 booths · No account or purchase needed for the drill.</p></div>
+<figure><figcaption><strong>Approved floor plan</strong><span>Hall 01 · Revision B</span></figcaption>
+<div class="grid" aria-hidden="true"><span>A01</span><span>A02</span><span>A03</span><span>A04</span><span></span><span>A05</span><span>A06</span><span>A07</span><span>A08</span><span>B01</span><span>B02</span><span>B03</span><span>B04</span><span></span><span>B05</span><span class="linen">B06</span><span>B07</span><span>B08</span><span class="aisle">Central aisle</span><span>C01</span><span>C02</span><span>C03</span><span>C04</span><span></span><span>C05</span><span>C06</span><span class="clay">C07</span><span>C08</span><span>D01</span><span>D02</span><span>D03</span><span>D04</span><span></span><span>D05</span><span>D06</span><span>D07</span><span class="same">D08</span></div>
+<div class="legend"><span class="claytext"><b>C07</b> Clay Atelier</span><span class="linentext"><b>B06</b> Mode Linen</span><span><b>D08</b> Wren Ceramics</span></div>
+</figure>
+</section>
+<section class="step"><div class="number"><strong>1</strong> Visitor test</div><div>
+<h2>Open both maps on a phone</h2>
+<p>Ask a volunteer to find <strong>Clay Atelier</strong> by name. Select the result and check where the pin lands. Repeat with <strong>Mode Linen</strong>, then try <strong>Wren Ceramics</strong>, which did not move. Which link should the front desk use?</p>
+<div class="pair">
+<a class="map" href="index.html" target="_blank" rel="noopener"><span>Example 01 · New tab</span>Open first map <b aria-hidden="true">↗</b></a>
+<a class="map" href="Saturday.html" target="_blank" rel="noopener"><span>Example 02 · New tab</span>Open second map <b aria-hidden="true">↗</b></a>
+</div>
+<details><summary>Check your answer</summary><div class="answer">
+<table><thead><tr><th scope="col">Exhibitor</th><th scope="col">First map</th><th scope="col">Second map</th></tr></thead>
+<tbody><tr><td>Clay Atelier</td><td>B06</td><td><strong>C07</strong></td></tr><tr><td>Mode Linen</td><td>C07</td><td><strong>B06</strong></td></tr><tr><td>Wren Ceramics</td><td>D08</td><td><strong>D08</strong></td></tr></tbody></table>
+<p>Use the <strong>second map</strong>. Both versions list 32 booths, so a row count alone misses the swap. Check both exhibitors because correcting just one could give them the same booth.</p>
+<p>Wren is a control. If that pin also moved, stop and check whether you have the wrong hall, date or file.</p></div></details>
+</div></section>
+<section class="step"><div class="number"><strong>2</strong> Web team</div><div>
+<h2>Keep the same link after a change</h2>
+<p>The examples above have separate links so you can compare them. To rehearse a real update, use a <strong>new, empty test location</strong> on an approved web host that can serve HTML and JavaScript. This optional exercise is for the person who maintains your event website.</p>
+<ol>
+<li>Download <a href="rehearsal-before.zip" download>the original map (ZIP)</a>. Extract it. The folder contains only <strong>index.html</strong>. Publish that file at the test location. Never replace your event homepage.</li>
+<li>Open the test link and confirm Clay Atelier is at <strong>B06</strong>. Keep that tab open. Save the link exactly as a printed QR code would.</li>
+<li>In a separate folder, extract <a href="rehearsal-after.zip" download>the revised map (ZIP)</a>. Replace the first test file at the <strong>same address</strong>. Refresh the host’s cache if needed.</li>
+<li>Open the saved link on another device or in a fresh browser. Expect <strong>C07</strong>, <strong>B06</strong> and <strong>D08</strong> for the three names above. The old tab or a downloaded copy may still show old data.</li>
+</ol>
+<p><strong>Still seeing B06 for Clay Atelier?</strong> Even a new tab can share an old copy. Check the uploaded revision, ask the web team to refresh the cached page and test the exact link on the sign again. Use the verified desk list until the link passes.</p>
+<p class="mini">If the browser downloads the page, shows code, or never displays a searchable map, check with the site administrator. A document upload field may accept only images or PDFs. The example maps contain fictional names and do not update themselves.</p>
+</div></section>
+<section class="step"><div class="number"><strong>3</strong> Front desk</div><div>
+<h2>Give volunteers a fallback</h2>
+<p>If two visitors see different answers, pause the directions, check the approved list with the floor lead and record the revision time. Use the verified text list while the web team fixes the map. Replace outdated paper copies too.</p>
+<div class="panel"><h3>What to tell a visitor</h3><p>“Clay Atelier is now at C07. I checked with the floor lead. Please use this list while we update the online map.”</p></div>
+<p style="margin:18px 0 12px">Save a copy of the <a href="Saturday.csv" download>revised directory (CSV)</a> before doors open. Keep booth IDs as text. Remove private contact and payment details from any list you share.</p>
+<details><summary>View all 32 names and booths · Revision B</summary><ul class="roster"><li><span>Arc Glass</span> <b>A08</b></li><li><span>Avenue Ink</span> <b>C01</b></li><li><span>Bower Works</span> <b>D06</b></li><li><span>Clay Atelier</span> <b>C07</b></li><li><span>Delta House</span> <b>D03</b></li><li><span>Elm &amp; Loom</span> <b>C06</b></li><li><span>Fjord Prints</span> <b>B05</b></li><li><span>Flint Works</span> <b>A03</b></li><li><span>Forma Wood</span> <b>B08</b></li><li><span>Found Paper</span> <b>C08</b></li><li><span>Hill Type</span> <b>C04</b></li><li><span>Kindred Wool</span> <b>B04</b></li><li><span>Lake Mills</span> <b>D04</b></li><li><span>Linea Paper</span> <b>A07</b></li><li><span>Mode Linen</span> <b>B06</b></li><li><span>Nook Editions</span> <b>B07</b></li><li><span>Northbank</span> <b>A05</b></li><li><span>Ocre Design</span> <b>C05</b></li><li><span>Pale Earth</span> <b>A01</b></li><li><span>Raku &amp; Co.</span> <b>B01</b></li><li><span>Rive Goods</span> <b>C03</b></li><li><span>Root Supply</span> <b>A04</b></li><li><span>Sand Studio</span> <b>D01</b></li><li><span>Sel &amp; Sable</span> <b>B03</b></li><li><span>Soft Brass</span> <b>D02</b></li><li><span>Studio Ciel</span> <b>A06</b></li><li><span>Tin Yard</span> <b>B02</b></li><li><span>Unit Eight</span> <b>D07</b></li><li><span>Via Stone</span> <b>D05</b></li><li><span>Wick &amp; Form</span> <b>A02</b></li><li><span>Wild Thread</span> <b>C02</b></li><li><span>Wren Ceramics</span> <b>D08</b></li></ul></details>
+<p style="margin-top:16px">One exhibitor at two booths? Try <a href="TwoBooths.html" target="_blank" rel="noopener">the separate two-stand example</a> and search for Clay Atelier. Check C07 and D04 separately. D04 belongs to Lake Mills in Revision B, so keep this exercise separate.</p>
+</div></section>
+<section class="step" id="handoff"><div class="number"><strong>4</strong> Handoff</div><div>
+<h2>Run the check at your own event</h2>
+<p><a href="booth-handoff.pdf">Open the blank handoff sheet (PDF)</a> and print it using Fit to page. Use a fresh sheet for each hall and date. Use the boxes below for practice only. They stay on this page.</p>
+<ul class="checks">
+<li><label><input type="checkbox">The floor lead confirmed both changes, the hall and the effective time.</label></li>
+<li><label><input type="checkbox">A second person used the public link to check both changed booths and one unchanged booth.</label></li>
+<li><label><input type="checkbox">The desk has a current text directory and outdated signs have been replaced.</label></li>
+<li><label><input type="checkbox">The next shift knows which version to use and who can resolve conflicts.</label></li>
+</ul>
+</div></section>
+</main>
+<footer><strong>Booth Match</strong><p>This exercise works with any mapping system. If your plan is a PDF with selectable booth numbers, you can also <a href="https://github.com/macouinea-web/exhibitor-map-example#readme">check a PDF against a list</a> for free. The optional editor that exports custom maps is sold separately. No software purchase is needed here.</p></footer>
+</body></html>
