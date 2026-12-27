@@ -4,7 +4,13 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'nonce-ed407a4b26ac6ecf0e1c72575d46196906d5'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#152d30">
-<title>Exhibitor directory</title>
+<title>Searchable Exhibitor Map Demo | Booth Match</title>
+<meta name="description" content="Try a 32-booth map on your phone. Search for Clay Atelier or B06. On desktop, check your own PDF floor plan and exhibitor CSV for free.">
+<link rel="canonical" href="https://macouinea-web.github.io/exhibitor-map-example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Find a booth by name or number | Booth Match">
+<meta property="og:description" content="Try the fictional Material Fair map. Find Clay Atelier among 32 exhibitors and see its booth on the floor plan.">
+<meta property="og:url" content="https://macouinea-web.github.io/exhibitor-map-example/">
 <style>
 *{box-sizing:border-box}
 :root{--ink:#152d30;--pine:#075d52;--paper:#f7f6f0;--hot:#f3532d;--line:#d9dfd8;--gray:#526664}
@@ -126,7 +132,7 @@ body{grid-template-rows:auto auto minmax(0,1fr)}.sample{display:flex;align-items
   'use strict'
   const {title,width,height,rows}=config
   const $=id=>document.getElementById(id)
-  document.title=$('title').textContent=title
+  $('title').textContent=title
   const map=$('map'), plan=$('plan'), pin=$('pin'), search=$('search'), list=$('list')
   const simplify=s=>s.toLowerCase().normalize('NFKD').replace(/\p{M}/gu,'')
     .replace(/ß/g,'ss').replace(/æ/g,'ae').replace(/œ/g,'oe').replace(/ø/g,'o').replace(/ł/g,'l').replace(/[^\p{L}\p{N}]/gu,'')
