@@ -14,6 +14,8 @@ A fictional art fair has 32 booths. A visitor knows the name **Clay Atelier**, b
 
 ## Check a floor plan
 
+**Before you buy Studio**, try copying a number from inside a booth on the original PDF. A perfect match can still point to a printed directory. Check the aisles and entrances on the full plan, then inspect every red circle. If it lands on a list, choose **Change area** and frame only the hall. If you cannot verify the pins, skip the purchase. Studio uses the same matching method.
+
 [Booth Match Check](https://github.com/macouinea-web/exhibitor-map-example/releases/tag/check-v1.0.1) is the free desktop checker. Download the HTML file under Assets and open it in current desktop Chrome or Edge. It reads local files. The editor that exports these maps is sold separately.
 
 1. Download [Hall.pdf](Hall.pdf) and a CSV above using the raw download button. Keep the leading zeros in booth IDs.
