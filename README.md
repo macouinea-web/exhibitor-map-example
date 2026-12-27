@@ -21,6 +21,12 @@ A fictional art fair has 32 booths. A visitor knows the name **Clay Atelier**, b
 3. Inspect each location. A text match can land on a legend. Scans and numbers converted to shapes will not work. Use the built-in error sample to see a duplicate booth and a missing number.
 4. For multiple stands, give each booth code its own row. For two names sharing one stand, combine the names in one row. Separate different dates or halls.
 
+### CSV column names · Français / Deutsch
+
+**Français** — Si la ligne 2 est signalée, vérifiez les colonnes proposées. Sous **Booth number**, choisissez « N° de stand ». Sous **Exhibitor name**, choisissez « Nom de l’exposant ». Enregistrez le CSV en UTF-8. Les noms et le titre de la carte peuvent être en français. Les commandes restent en anglais.
+
+**Deutsch** — Bei einer Meldung zu Zeile 2 prüfen Sie zuerst die Spaltenauswahl. Wählen Sie unter **Booth number** die Spalte „Standnummer“ und unter **Exhibitor name** die Spalte „Aussteller“. Speichern Sie die CSV-Datei als UTF-8. Namen und Kartentitel können auf Deutsch sein. Die Bedienelemente bleiben auf Englisch.
+
 ## Publish the visitor file
 
 Each example is a complete static HTML page with embedded data. No build step is needed. The two alternate examples have distinct page titles so you can compare them in separate tabs.
