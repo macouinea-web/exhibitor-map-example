@@ -97,10 +97,12 @@ main{grid-template-columns:100%;grid-template-rows:auto minmax(150px,53%) minmax
 body{min-height:346px}
 }
 @media(max-width:350px){#center span{display:none}}
+body{grid-template-rows:auto auto minmax(0,1fr)}.sample{display:flex;align-items:center;justify-content:center;gap:12px;min-height:40px;background:#d9f3e6;color:#15453d;font-size:14px}.sample a{display:inline-flex;align-items:center;min-height:40px;font-weight:650;color:#075349;text-underline-offset:3px}.sample a:focus-visible{outline:3px solid #075349;outline-offset:-2px}@media(max-width:440px){.sample{gap:8px;font-size:13px}}@media(max-width:340px){.sample{font-size:12px;gap:6px}}@media(max-height:430px){.sample,.sample a{min-height:30px}}
 </style></head>
 <body>
 <header><svg aria-hidden="true" viewBox="0 0 36 34" stroke="none"><path fill="#94d4bd" stroke="none" d="M1 5 11 1v27L1 32ZM25 5 35 1v27l-10 4Z"/><path fill="#fff" stroke="none" d="m13 1 10 4v27l-10-4Z"/><circle cx="18" cy="16" r="5" fill="#f3532d" stroke="#152d30" stroke-width="2.5"/></svg>
 <h1 id="title"></h1><button id="reset"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 11a8 8 0 1 1 2 6M4 4v7h7"/></svg>Reset</button></header>
+<nav class="sample" aria-label="Organizer resources"><span>Fictional demo</span><a href="https://github.com/macouinea-web/exhibitor-map-example#check-a-floor-plan" target="_blank" rel="noopener noreferrer">Check your own floor plan ↗</a></nav>
 <main>
 <section class="find">
 <div class="heading"><h2>Exhibitors</h2><span id="count" role="status"></span></div>
